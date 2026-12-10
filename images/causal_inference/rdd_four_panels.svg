@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8" standalone="no"?>
 <!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
   "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
-<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="792pt" height="633.6pt" viewBox="0 0 792 633.6" xmlns="http://www.w3.org/2000/svg" version="1.1">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="792pt" height="556pt" viewBox="0 0 792 556" xmlns="http://www.w3.org/2000/svg" version="1.1">
  <metadata>
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
@@ -20,23 +20,7 @@
   <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
  </defs>
  <g id="figure_1">
-  <g id="patch_1">
-   <path d="M 0 633.6 
-L 792 633.6 
-L 792 0 
-L 0 0 
-z
-" style="fill: #ffffff"/>
-  </g>
   <g id="axes_1">
-   <g id="patch_2">
-    <path d="M 71.28 215.154383 
-L 380.655 215.154383 
-L 380.655 50.688 
-L 71.28 50.688 
-z
-" style="fill: #ffffff"/>
-   </g>
    <g id="line2d_1">
     <path d="M 242.950994 215.154383 
 L 242.950994 50.688 
@@ -1749,14 +1733,6 @@ z
    </g>
   </g>
   <g id="axes_2">
-   <g id="patch_5">
-    <path d="M 454.905 215.154383 
-L 764.28 215.154383 
-L 764.28 50.688 
-L 454.905 50.688 
-z
-" style="fill: #ffffff"/>
-   </g>
    <g id="line2d_15">
     <path d="M 626.575994 215.154383 
 L 626.575994 50.688 
@@ -3410,14 +3386,6 @@ L 764.28 215.154383
    </g>
   </g>
   <g id="axes_3">
-   <g id="patch_8">
-    <path d="M 71.28 437.184 
-L 380.655 437.184 
-L 380.655 272.717617 
-L 71.28 272.717617 
-z
-" style="fill: #ffffff"/>
-   </g>
    <g id="line2d_27">
     <path d="M 242.950994 437.184 
 L 242.950994 272.717617 
@@ -5101,14 +5069,6 @@ L 380.655 437.184
    </g>
   </g>
   <g id="axes_4">
-   <g id="patch_11">
-    <path d="M 454.905 437.184 
-L 764.28 437.184 
-L 764.28 272.717617 
-L 454.905 272.717617 
-z
-" style="fill: #ffffff"/>
-   </g>
    <g id="line2d_42">
     <path d="M 626.575994 437.184 
 L 626.575994 272.717617 
@@ -6844,9 +6804,6 @@ L 764.28 437.184
      <tspan x="630.668152" y="-0.3125" style="font-size: 12.943154px; font-family: 'DejaVu Sans'; fill: #3c494e">)</tspan>
     </text>
    </g>
-  </g>
-  <g id="text_64">
-   <text style="font-size: 11px; font-family: 'Heiti TC'; text-anchor: start; fill: #657178" x="71.28" y="573.408" transform="rotate(-0 71.28 573.408)">注：根据参考图中的矢量散点重新绘制，坐标由图中刻度还原</text>
   </g>
   <g id="legend_1">
    <g id="line2d_55">

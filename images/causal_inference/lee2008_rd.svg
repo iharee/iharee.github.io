@@ -20,23 +20,7 @@
   <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
  </defs>
  <g id="figure_1">
-  <g id="patch_1">
-   <path d="M 0 518.4 
-L 590.4 518.4 
-L 590.4 0 
-L 0 0 
-z
-" style="fill: #ffffff"/>
-  </g>
   <g id="axes_1">
-   <g id="patch_2">
-    <path d="M 88.56 326.592 
-L 560.88 326.592 
-L 560.88 67.392 
-L 88.56 67.392 
-z
-" style="fill: #ffffff"/>
-   </g>
    <g id="line2d_1">
     <path d="M 324.72 326.592 
 L 324.72 67.392 
@@ -6720,14 +6704,6 @@ L 114.66 107.082
    </g>
   </g>
   <g id="axes_2">
-   <g id="patch_6">
-    <path d="M 88.56 409.536 
-L 560.88 409.536 
-L 560.88 341.325474 
-L 88.56 341.325474 
-z
-" style="fill: #ffffff"/>
-   </g>
    <g id="line2d_12">
     <path d="M 324.72 409.536 
 L 324.72 341.325474 
