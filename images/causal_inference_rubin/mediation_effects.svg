@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="1400" height="700" viewBox="0 0 1400 700" role="img"
+     aria-labelledby="diagram-title diagram-desc">
+  <title id="diagram-title">Mediation diagram with direct and indirect effects</title>
+  <desc id="diagram-desc">A directed acyclic graph with X pointing to Z, M, and Y; Z pointing to M and Y; and M pointing to Y. The indirect effect is beta one theta two and the direct effect is theta one.</desc>
+
+  <defs>
+    <marker id="arrowhead" markerWidth="12" markerHeight="12" refX="10" refY="6"
+            orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M 0 0 L 12 6 L 0 12 z" fill="#000"/>
+    </marker>
+    <style>
+      .edge {
+        fill: none;
+        stroke: #000;
+        stroke-width: 2.4;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        marker-end: url(#arrowhead);
+      }
+      .node {
+        font-family: "Times New Roman", "DejaVu Serif", serif;
+        font-size: 54px;
+        font-style: italic;
+        fill: #000;
+        text-anchor: middle;
+      }
+      .coefficient {
+        font-family: "STIX Math", "STIXGeneral", "DejaVu Serif", serif;
+        font-size: 37px;
+        font-style: normal;
+        fill: #000;
+        text-anchor: middle;
+      }
+      .effect-label {
+        font-family: "Times New Roman", "DejaVu Serif", serif;
+        font-size: 48px;
+        fill: #000;
+      }
+      .effect-math {
+        font-family: "STIX Math", "STIXGeneral", "DejaVu Serif", serif;
+        font-size: 49px;
+        font-style: normal;
+        fill: #000;
+      }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="1400" height="700" fill="#fff"/>
+
+  <!-- Directed edges -->
+  <path class="edge" d="M 377 82 L 94 356" />                 <!-- X -> Z -->
+  <path class="edge" d="M 405 83 L 405 354" />                 <!-- X -> M -->
+  <path class="edge" d="M 434 82 L 715 356" />                 <!-- X -> Y -->
+  <path class="edge" d="M 119 392 L 348 392" />                <!-- Z -> M -->
+  <path class="edge" d="M 460 392 L 696 392" />                <!-- M -> Y -->
+  <path class="edge" d="M 98 414 A 310 220 0 0 0 718 414" /><!-- Z -> Y: symmetric lower half-ellipse; spaced from Z -->
+
+  <!-- Edge coefficients -->
+  <text class="coefficient" x="447" y="238">𝛽<tspan baseline-shift="sub" font-size="25" font-style="normal">2</tspan></text>
+  <text class="coefficient" x="587" y="195">𝜃<tspan baseline-shift="sub" font-size="25" font-style="normal">4</tspan></text>
+  <text class="coefficient" x="235" y="370">𝛽<tspan baseline-shift="sub" font-size="25" font-style="normal">1</tspan></text>
+  <text class="coefficient" x="582" y="370">𝜃<tspan baseline-shift="sub" font-size="25" font-style="normal">2</tspan></text>
+  <text class="coefficient" x="405" y="585">𝜃<tspan baseline-shift="sub" font-size="25" font-style="normal">1</tspan></text>
+
+  <!-- Node labels -->
+  <text class="node" x="405" y="68">X</text>
+  <text class="node" x="62" y="420">Z</text>
+  <text class="node" x="405" y="420">M</text>
+  <text class="node" x="742" y="420">Y</text>
+
+  <!-- Effect summary -->
+  <text class="effect-label" x="905" y="395">indirect effect:</text>
+  <text class="effect-math" x="1265" y="395">𝛽<tspan baseline-shift="sub" font-size="31" font-style="normal">1</tspan>𝜃<tspan baseline-shift="sub" font-size="31" font-style="normal">2</tspan></text>
+
+  <text class="effect-label" x="955" y="590">direct effect:</text>
+  <text class="effect-math" x="1270" y="590">𝜃<tspan baseline-shift="sub" font-size="31" font-style="normal">1</tspan></text>
+</svg>
