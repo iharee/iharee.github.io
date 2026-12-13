@@ -47,8 +47,6 @@
     </style>
   </defs>
 
-  <rect x="0" y="0" width="1400" height="700" fill="#fff"/>
-
   <!-- Directed edges -->
   <path class="edge" d="M 377 82 L 94 356" />                 <!-- X -> Z -->
   <path class="edge" d="M 405 83 L 405 354" />                 <!-- X -> M -->
